@@ -821,7 +821,6 @@
 .aqx01.dnscry.pt
 .atl01.dnscry.pt
 .blr01.dnscry.pt
-.bne01.dnscry.pt
 .bom02.dnscry.pt
 .bre01.dnscry.pt
 .bts01.dnscry.pt
@@ -846,7 +845,6 @@
 .fra02.dnscry.pt
 .geg01.dnscry.pt
 .grr01.dnscry.pt
-.gva01.dnscry.pt
 .haf01.dnscry.pt
 .han01.dnscry.pt
 .hel01.dnscry.pt
@@ -895,7 +893,6 @@
 .par01.dnscry.pt
 .pdx01.dnscry.pt
 .ped01.dnscry.pt
-.per01.dnscry.pt
 .phx01.dnscry.pt
 .prg01.dnscry.pt
 .rdd01.dnscry.pt
@@ -905,14 +902,11 @@
 .sgn01.dnscry.pt
 .sin02.dnscry.pt
 .sin03.dnscry.pt
-.sjc01.dnscry.pt
-.sjc02.dnscry.pt
 .slc01.dnscry.pt
 .sof01.dnscry.pt
 .sto01.dnscry.pt
 .sto02.dnscry.pt
 .syd02.dnscry.pt
-.tbs01.dnscry.pt
 .tia01.dnscry.pt
 .tll01.dnscry.pt
 .tpa01.dnscry.pt
@@ -3029,7 +3023,6 @@
 .dns.youni.win
 .fei.youtop.top
 .dus.ysbs.uk
-.doh.yspv.ru
 .dns.ytpom.ru
 .dns2.ytpom.ru
 .dns.yu.dev
